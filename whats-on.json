@@ -173,6 +173,23 @@
     }
    ],
    "free": []
+  },
+  {
+   "day": 6,
+   "name": "Sunday",
+   "date": "2026-12-06",
+   "items": [
+    {
+     "title": "North Muirton's BIG Christmas Fun Day",
+     "time": "12pm–4pm",
+     "desc": "Santa's Grotto, live stage, Makers Market, free food, face painting and the TV raffle. Free, everyone welcome.",
+     "ours": true,
+     "room": "",
+     "link": "",
+     "sort": "08:00"
+    }
+   ],
+   "free": []
   }
  ],
  "hireLink": "https://northmuirtoncc.org.uk/contact"
