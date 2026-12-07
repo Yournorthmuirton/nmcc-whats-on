@@ -58,11 +58,11 @@
    "items": [
     {
      "title": "Futures for Families drop-in",
-     "time": "9:15am–3pm",
+     "time": "11am–3pm",
      "desc": "Free employment support for parents from Perth & Kinross Council.",
      "ours": false,
      "room": "",
-     "link": "https://www.pkc.gov.uk/article/21758/Futures-For-Families-Employment-support-for-parents",
+     "link": "",
      "sort": "09:00"
     },
     {
@@ -127,15 +127,6 @@
    "date": "2026-12-11",
    "items": [
     {
-     "title": "PKC Services",
-     "time": "9:15am–11:45am",
-     "desc": "",
-     "ours": false,
-     "room": "",
-     "link": "",
-     "sort": "09:00"
-    },
-    {
      "title": "PKC Digital Skills Class",
      "time": "9:30am–11:30am",
      "desc": "Free computer and IT learning with Perth & Kinross Council Adult Learning.",
@@ -143,15 +134,6 @@
      "room": "Small Meeting Room",
      "link": "",
      "sort": "09:15"
-    },
-    {
-     "title": "SM Dance Studio",
-     "time": "4pm–5pm",
-     "desc": "",
-     "ours": false,
-     "room": "",
-     "link": "",
-     "sort": "15:45"
     },
     {
      "title": "Perth & Chaos Women's Drum Group",
@@ -164,6 +146,19 @@
     }
    ],
    "free": []
+  },
+  {
+   "day": 6,
+   "name": "Sunday",
+   "date": "2026-12-13",
+   "items": [],
+   "free": [
+    {
+     "label": "Daytime",
+     "time": "9am–5pm",
+     "sort": "09:00"
+    }
+   ]
   }
  ],
  "hireLink": "https://northmuirtoncc.org.uk/contact"
