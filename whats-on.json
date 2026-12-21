@@ -1,11 +1,11 @@
 {
- "weekStart": "2026-12-14",
- "range": "14–20 December",
+ "weekStart": "2026-12-21",
+ "range": "21–27 December",
  "days": [
   {
    "day": 0,
    "name": "Monday",
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "items": [
     {
      "title": "ZHP Perth Polish Scouting Association",
@@ -17,18 +17,12 @@
      "sort": "17:45"
     }
    ],
-   "free": [
-    {
-     "label": "Daytime",
-     "time": "9am–5pm",
-     "sort": "09:00"
-    }
-   ]
+   "free": []
   },
   {
    "day": 1,
    "name": "Tuesday",
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "items": [
     {
      "title": "Royal Voluntary Service Lunch Club",
@@ -54,7 +48,7 @@
   {
    "day": 2,
    "name": "Wednesday",
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "items": [
     {
      "title": "Futures for Families drop-in",
@@ -89,69 +83,16 @@
   {
    "day": 3,
    "name": "Thursday",
-   "date": "2026-12-17",
+   "date": "2026-12-24",
    "items": [
     {
-     "title": "Yoga Perth",
-     "time": "9:20am–10:20am",
-     "desc": "Hatha yoga for beginners and experienced. £6 drop-in.",
-     "ours": false,
-     "room": "",
-     "link": "https://yogaperth.co.uk/weekly-yoga-classes/",
-     "sort": "09:15"
-    },
-    {
-     "title": "Lunchtime Hot Chocolate",
-     "time": "1pm–2pm",
-     "desc": "Free hot chocolate for secondary students",
-     "ours": true,
-     "room": "",
-     "link": "",
-     "sort": "12:30"
-    },
-    {
-     "title": "P6/7 Youth Club",
-     "time": "4:30pm–5:30pm",
-     "desc": "",
-     "ours": true,
-     "room": "",
-     "link": "",
-     "sort": "15:45"
-    },
-    {
-     "title": "Slimming World",
-     "time": "7:30pm–8:30pm",
-     "desc": "Weekly weigh-in and support group.",
-     "ours": false,
-     "room": "",
-     "link": "https://www.slimmingworld.co.uk/group/565310",
-     "sort": "18:15"
-    }
-   ],
-   "free": []
-  },
-  {
-   "day": 4,
-   "name": "Friday",
-   "date": "2026-12-18",
-   "items": [
-    {
-     "title": "PKC Services",
-     "time": "9:15am–11:45am",
-     "desc": "",
+     "title": "Centre closed for Christmas",
+     "time": "Reopens Mon 4 Jan",
+     "desc": "Closed from Thursday 24 December to Sunday 3 January. Merry Christmas!",
      "ours": false,
      "room": "",
      "link": "",
-     "sort": "09:00"
-    },
-    {
-     "title": "PKC Digital Skills Class",
-     "time": "9:30am–11:30am",
-     "desc": "Free computer and IT learning with Perth & Kinross Council Adult Learning.",
-     "ours": false,
-     "room": "Small Meeting Room",
-     "link": "",
-     "sort": "09:15"
+     "sort": "00:00"
     }
    ],
    "free": []
